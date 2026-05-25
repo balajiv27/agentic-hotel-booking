@@ -1,0 +1,769 @@
+{
+  "hotels": [
+    {
+      "id": "chn-001",
+      "name": "Taj Coromandel",
+      "city": "Chennai",
+      "locality": "Nungambakkam",
+      "address": "37 Mahatma Gandhi Road, Nungambakkam, Chennai 600034",
+      "stars": 5,
+      "pricePerNight": 18500,
+      "currency": "INR",
+      "description": "Iconic luxury hotel in the heart of Chennai's business district, offering world-class hospitality with a blend of traditional South Indian elegance and modern amenities.",
+      "amenities": ["Swimming Pool", "Spa & Wellness", "Fitness Center", "Multi-cuisine Restaurant", "Bar & Lounge", "Free WiFi", "Valet Parking", "Concierge", "24-hour Room Service", "Business Center"],
+      "nearbyLandmarks": ["US Consulate", "Spencer Plaza Mall", "Valluvar Kottam", "Gemini Flyover"],
+      "thumbnailUrl": "/hotels/hotel-luxury-heritage.jpg",
+      "imageUrls": ["/hotels/hotel-luxury-heritage.jpg", "/hotels/room-deluxe.jpg", "/hotels/room-suite.jpg"],
+      "rooms": [
+        {
+          "id": "chn-001-sup",
+          "type": "Superior Room",
+          "maxOccupancy": 2,
+          "sizeSqft": 340,
+          "bedType": "King",
+          "imageUrl": "/hotels/room-standard.jpg",
+          "amenities": ["AC", "42\" LED TV", "Mini Bar", "Free WiFi", "Electronic Safe", "Bathrobe & Slippers"],
+          "mealOptions": [
+            { "plan": "RoomOnly", "code": "RO", "pricePerNight": 18500 },
+            { "plan": "Breakfast", "code": "BB", "pricePerNight": 21000 },
+            { "plan": "HalfBoard", "code": "HB", "pricePerNight": 26000 },
+            { "plan": "FullBoard", "code": "FB", "pricePerNight": 30500 }
+          ]
+        },
+        {
+          "id": "chn-001-dlx",
+          "type": "Deluxe Room",
+          "maxOccupancy": 2,
+          "sizeSqft": 420,
+          "bedType": "King",
+          "imageUrl": "/hotels/room-deluxe.jpg",
+          "amenities": ["AC", "55\" LED TV", "Mini Bar", "Free WiFi", "Electronic Safe", "Bathtub", "City View", "Bathrobe & Slippers"],
+          "mealOptions": [
+            { "plan": "RoomOnly", "code": "RO", "pricePerNight": 24000 },
+            { "plan": "Breakfast", "code": "BB", "pricePerNight": 26500 },
+            { "plan": "HalfBoard", "code": "HB", "pricePerNight": 31500 },
+            { "plan": "FullBoard", "code": "FB", "pricePerNight": 36000 }
+          ]
+        },
+        {
+          "id": "chn-001-suite",
+          "type": "Luxury Suite",
+          "maxOccupancy": 3,
+          "sizeSqft": 780,
+          "bedType": "King",
+          "imageUrl": "/hotels/room-suite.jpg",
+          "amenities": ["AC", "65\" LED TV", "Full Bar", "Free WiFi", "Living Room", "Jacuzzi", "Panoramic City View", "Butler Service"],
+          "mealOptions": [
+            { "plan": "RoomOnly", "code": "RO", "pricePerNight": 45000 },
+            { "plan": "Breakfast", "code": "BB", "pricePerNight": 48500 },
+            { "plan": "HalfBoard", "code": "HB", "pricePerNight": 54000 },
+            { "plan": "FullBoard", "code": "FB", "pricePerNight": 60000 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chn-002",
+      "name": "Hyatt Regency Chennai",
+      "city": "Chennai",
+      "locality": "Anna Salai",
+      "address": "365 Anna Salai, Teynampet, Chennai 600018",
+      "stars": 5,
+      "pricePerNight": 14500,
+      "currency": "INR",
+      "description": "Contemporary luxury hotel on the iconic Anna Salai road, featuring stunning views of the Chennai skyline and proximity to major business hubs and attractions.",
+      "amenities": ["Rooftop Pool", "Spa", "Gym", "Multiple Restaurants", "Sky Bar", "Free WiFi", "Parking", "Meeting Rooms", "Airport Shuttle"],
+      "nearbyLandmarks": ["Sathyam Cinemas", "Woodlands Drive-in", "Nandanam MRTS", "Music Academy"],
+      "thumbnailUrl": "/hotels/hotel-hyatt-chennai.jpg",
+      "imageUrls": ["/hotels/hotel-hyatt-chennai.jpg", "/hotels/room-deluxe.jpg", "/hotels/room-suite.jpg"],
+      "rooms": [
+        {
+          "id": "chn-002-std",
+          "type": "Standard Room",
+          "maxOccupancy": 2,
+          "sizeSqft": 310,
+          "bedType": "Queen",
+          "imageUrl": "/hotels/room-standard.jpg",
+          "amenities": ["AC", "42\" LED TV", "Mini Fridge", "Free WiFi", "Work Desk"],
+          "mealOptions": [
+            { "plan": "RoomOnly", "code": "RO", "pricePerNight": 14500 },
+            { "plan": "Breakfast", "code": "BB", "pricePerNight": 16800 },
+            { "plan": "HalfBoard", "code": "HB", "pricePerNight": 21000 },
+            { "plan": "FullBoard", "code": "FB", "pricePerNight": 25500 }
+          ]
+        },
+        {
+          "id": "chn-002-dlx",
+          "type": "Deluxe King Room",
+          "maxOccupancy": 2,
+          "sizeSqft": 380,
+          "bedType": "King",
+          "imageUrl": "/hotels/room-deluxe.jpg",
+          "amenities": ["AC", "50\" LED TV", "Mini Bar", "Free WiFi", "Bathtub", "City View"],
+          "mealOptions": [
+            { "plan": "RoomOnly", "code": "RO", "pricePerNight": 18000 },
+            { "plan": "Breakfast", "code": "BB", "pricePerNight": 20500 },
+            { "plan": "HalfBoard", "code": "HB", "pricePerNight": 25000 },
+            { "plan": "FullBoard", "code": "FB", "pricePerNight": 29500 }
+          ]
+        },
+        {
+          "id": "chn-002-club",
+          "type": "Club Room",
+          "maxOccupancy": 2,
+          "sizeSqft": 400,
+          "bedType": "King",
+          "imageUrl": "/hotels/room-suite.jpg",
+          "amenities": ["AC", "55\" LED TV", "Mini Bar", "Free WiFi", "Club Lounge Access", "Evening Cocktails", "Business Services"],
+          "mealOptions": [
+            { "plan": "RoomOnly", "code": "RO", "pricePerNight": 22000 },
+            { "plan": "Breakfast", "code": "BB", "pricePerNight": 24500 },
+            { "plan": "HalfBoard", "code": "HB", "pricePerNight": 29000 },
+            { "plan": "FullBoard", "code": "FB", "pricePerNight": 34000 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chn-003",
+      "name": "Radisson Blu GRT Hotel",
+      "city": "Chennai",
+      "locality": "Chennai Airport",
+      "address": "531 GST Road, Meenambakkam, Chennai 600027",
+      "stars": 4,
+      "pricePerNight": 8500,
+      "currency": "INR",
+      "description": "Premium airport hotel offering seamless connectivity to Chennai International Airport. Perfect for business travellers and transit guests with excellent dining and recreation facilities.",
+      "amenities": ["Swimming Pool", "Fitness Center", "Multi-cuisine Restaurant", "Bar", "Free WiFi", "24-hour Reception", "Airport Transfer", "Business Center", "Laundry Service"],
+      "nearbyLandmarks": ["Chennai International Airport", "DLF IT Park", "Siruseri SIPCOT", "St. Thomas Mount"],
+      "thumbnailUrl": "/hotels/hotel-midrange.jpg",
+      "imageUrls": ["/hotels/hotel-midrange.jpg", "/hotels/room-standard.jpg", "/hotels/room-deluxe.jpg"],
+      "rooms": [
+        {
+          "id": "chn-003-std",
+          "type": "Superior Room",
+          "maxOccupancy": 2,
+          "sizeSqft": 300,
+          "bedType": "King",
+          "imageUrl": "/hotels/room-standard.jpg",
+          "amenities": ["AC", "42\" LED TV", "Mini Fridge", "Free WiFi", "Work Desk", "Electronic Safe"],
+          "mealOptions": [
+            { "plan": "RoomOnly", "code": "RO", "pricePerNight": 8500 },
+            { "plan": "Breakfast", "code": "BB", "pricePerNight": 10200 },
+            { "plan": "HalfBoard", "code": "HB", "pricePerNight": 13500 },
+            { "plan": "FullBoard", "code": "FB", "pricePerNight": 16800 }
+          ]
+        },
+        {
+          "id": "chn-003-dlx",
+          "type": "Deluxe Room",
+          "maxOccupancy": 2,
+          "sizeSqft": 350,
+          "bedType": "King",
+          "imageUrl": "/hotels/room-deluxe.jpg",
+          "amenities": ["AC", "50\" LED TV", "Mini Bar", "Free WiFi", "Bathtub", "Pool View"],
+          "mealOptions": [
+            { "plan": "RoomOnly", "code": "RO", "pricePerNight": 11000 },
+            { "plan": "Breakfast", "code": "BB", "pricePerNight": 12800 },
+            { "plan": "HalfBoard", "code": "HB", "pricePerNight": 16000 },
+            { "plan": "FullBoard", "code": "FB", "pricePerNight": 19500 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chn-004",
+      "name": "The Park Chennai",
+      "city": "Chennai",
+      "locality": "Anna Salai",
+      "address": "601 Anna Salai, Chennai 600006",
+      "stars": 5,
+      "pricePerNight": 12000,
+      "currency": "INR",
+      "description": "A design-forward luxury hotel known for its contemporary architecture, vibrant nightlife scene, and Acqua - one of Chennai's most beloved pool-side dining experiences.",
+      "amenities": ["Rooftop Pool", "Spa", "Gym", "Acqua Restaurant", "601 Bar", "Free WiFi", "Valet Parking", "Concierge"],
+      "nearbyLandmarks": ["Government Museum", "Thousand Lights Mosque", "Loyola College", "Anna Flyover"],
+      "thumbnailUrl": "/hotels/hotel-luxury-palace.jpg",
+      "imageUrls": ["/hotels/hotel-luxury-palace.jpg", "/hotels/room-deluxe.jpg", "/hotels/room-suite.jpg"],
+      "rooms": [
+        {
+          "id": "chn-004-dlx",
+          "type": "Deluxe Room",
+          "maxOccupancy": 2,
+          "sizeSqft": 360,
+          "bedType": "King",
+          "imageUrl": "/hotels/room-deluxe.jpg",
+          "amenities": ["AC", "46\" LED TV", "Mini Bar", "Free WiFi", "Electronic Safe"],
+          "mealOptions": [
+            { "plan": "RoomOnly", "code": "RO", "pricePerNight": 12000 },
+            { "plan": "Breakfast", "code": "BB", "pricePerNight": 14200 },
+            { "plan": "HalfBoard", "code": "HB", "pricePerNight": 18500 },
+            { "plan": "FullBoard", "code": "FB", "pricePerNight": 23000 }
+          ]
+        },
+        {
+          "id": "chn-004-suite",
+          "type": "Park Suite",
+          "maxOccupancy": 3,
+          "sizeSqft": 650,
+          "bedType": "King",
+          "imageUrl": "/hotels/room-suite.jpg",
+          "amenities": ["AC", "55\" LED TV", "Mini Bar", "Free WiFi", "Living Area", "Pool View", "Bathtub"],
+          "mealOptions": [
+            { "plan": "RoomOnly", "code": "RO", "pricePerNight": 28000 },
+            { "plan": "Breakfast", "code": "BB", "pricePerNight": 30500 },
+            { "plan": "HalfBoard", "code": "HB", "pricePerNight": 36000 },
+            { "plan": "FullBoard", "code": "FB", "pricePerNight": 42000 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chn-005",
+      "name": "ibis Chennai City Centre",
+      "city": "Chennai",
+      "locality": "Perungudi",
+      "address": "OMR, Perungudi, Chennai 600096",
+      "stars": 3,
+      "pricePerNight": 3800,
+      "currency": "INR",
+      "description": "Smart budget hotel on OMR (Old Mahabalipuram Road), Chennai's IT corridor. Ideal for business travellers visiting tech parks, with clean rooms and essential amenities at great value.",
+      "amenities": ["Restaurant", "Bar", "Free WiFi", "Fitness Center", "24-hour Reception", "Parking", "Business Center"],
+      "nearbyLandmarks": ["TIDEL Park", "Tidel Park IT SEZ", "Sholinganallur Junction", "Perungudi MRTS"],
+      "thumbnailUrl": "/hotels/hotel-budget.jpg",
+      "imageUrls": ["/hotels/hotel-budget.jpg", "/hotels/room-standard.jpg"],
+      "rooms": [
+        {
+          "id": "chn-005-std",
+          "type": "Standard Room",
+          "maxOccupancy": 2,
+          "sizeSqft": 220,
+          "bedType": "Queen",
+          "imageUrl": "/hotels/room-standard.jpg",
+          "amenities": ["AC", "32\" LED TV", "Free WiFi", "Work Desk"],
+          "mealOptions": [
+            { "plan": "RoomOnly", "code": "RO", "pricePerNight": 3800 },
+            { "plan": "Breakfast", "code": "BB", "pricePerNight": 4600 },
+            { "plan": "HalfBoard", "code": "HB", "pricePerNight": 6200 },
+            { "plan": "FullBoard", "code": "FB", "pricePerNight": 7800 }
+          ]
+        },
+        {
+          "id": "chn-005-sup",
+          "type": "Superior Room",
+          "maxOccupancy": 2,
+          "sizeSqft": 260,
+          "bedType": "King",
+          "imageUrl": "/hotels/room-deluxe.jpg",
+          "amenities": ["AC", "40\" LED TV", "Free WiFi", "Mini Fridge", "Work Desk"],
+          "mealOptions": [
+            { "plan": "RoomOnly", "code": "RO", "pricePerNight": 4800 },
+            { "plan": "Breakfast", "code": "BB", "pricePerNight": 5600 },
+            { "plan": "HalfBoard", "code": "HB", "pricePerNight": 7200 },
+            { "plan": "FullBoard", "code": "FB", "pricePerNight": 8800 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "blr-001",
+      "name": "The Leela Palace Bengaluru",
+      "city": "Bangalore",
+      "locality": "HAL Airport Road",
+      "address": "23 Airport Road, Kodihalli, Bengaluru 560008",
+      "stars": 5,
+      "pricePerNight": 19500,
+      "currency": "INR",
+      "description": "A palace-inspired luxury hotel set amid lush tropical gardens. The Leela Palace Bengaluru is a landmark of opulence offering world-class dining, a stunning pool, and proximity to Bangalore's tech corridor.",
+      "amenities": ["Lagoon Pool", "Spa Nirvana", "Gym", "Multiple Restaurants", "Piano Bar", "Free WiFi", "Valet Parking", "Butler Service", "Helipad", "Tennis Court"],
+      "nearbyLandmarks": ["HAL Airport", "Domlur", "Indiranagar", "Koramangala", "Embassy Golf Links"],
+      "thumbnailUrl": "/hotels/hotel-leela-blr.jpg",
+      "imageUrls": ["/hotels/hotel-leela-blr.jpg", "/hotels/room-deluxe.jpg", "/hotels/room-suite.jpg"],
+      "rooms": [
+        {
+          "id": "blr-001-dlx",
+          "type": "Deluxe Room",
+          "maxOccupancy": 2,
+          "sizeSqft": 420,
+          "bedType": "King",
+          "imageUrl": "/hotels/room-deluxe.jpg",
+          "amenities": ["AC", "55\" LED TV", "Mini Bar", "Free WiFi", "Bathtub", "Pool View", "Bathrobe"],
+          "mealOptions": [
+            { "plan": "RoomOnly", "code": "RO", "pricePerNight": 19500 },
+            { "plan": "Breakfast", "code": "BB", "pricePerNight": 22500 },
+            { "plan": "HalfBoard", "code": "HB", "pricePerNight": 28000 },
+            { "plan": "FullBoard", "code": "FB", "pricePerNight": 33000 }
+          ]
+        },
+        {
+          "id": "blr-001-prem",
+          "type": "Premier Room",
+          "maxOccupancy": 2,
+          "sizeSqft": 500,
+          "bedType": "King",
+          "imageUrl": "/hotels/room-suite.jpg",
+          "amenities": ["AC", "65\" LED TV", "Full Bar", "Free WiFi", "Jacuzzi", "Garden View", "Butler Service"],
+          "mealOptions": [
+            { "plan": "RoomOnly", "code": "RO", "pricePerNight": 27000 },
+            { "plan": "Breakfast", "code": "BB", "pricePerNight": 30000 },
+            { "plan": "HalfBoard", "code": "HB", "pricePerNight": 36000 },
+            { "plan": "FullBoard", "code": "FB", "pricePerNight": 42000 }
+          ]
+        },
+        {
+          "id": "blr-001-suite",
+          "type": "Palace Suite",
+          "maxOccupancy": 4,
+          "sizeSqft": 1100,
+          "bedType": "King",
+          "imageUrl": "/hotels/room-suite.jpg",
+          "amenities": ["AC", "65\" LED TV", "Full Bar", "Free WiFi", "Private Plunge Pool", "Living Room", "Dining Area", "Butler Service", "Panoramic View"],
+          "mealOptions": [
+            { "plan": "RoomOnly", "code": "RO", "pricePerNight": 75000 },
+            { "plan": "Breakfast", "code": "BB", "pricePerNight": 79000 },
+            { "plan": "HalfBoard", "code": "HB", "pricePerNight": 88000 },
+            { "plan": "FullBoard", "code": "FB", "pricePerNight": 97000 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "blr-002",
+      "name": "JW Marriott Hotel Bengaluru",
+      "city": "Bangalore",
+      "locality": "Vittal Mallya Road",
+      "address": "24/1 Vittal Mallya Road, Bengaluru 560001",
+      "stars": 5,
+      "pricePerNight": 16000,
+      "currency": "INR",
+      "description": "Sophisticated luxury in the heart of Bangalore's central business district. The JW Marriott offers stunning architecture with a dramatic 20-floor atrium, world-class spa, and exceptional dining.",
+      "amenities": ["Indoor Pool", "JW Spa", "Gym", "Spice Kitchen Restaurant", "Alto Vino Bar", "Free WiFi", "Valet Parking", "Concierge", "Club Lounge"],
+      "nearbyLandmarks": ["UB City Mall", "Cubbon Park", "Vidhana Soudha", "MG Road Metro", "Ulsoor Lake"],
+      "thumbnailUrl": "/hotels/hotel-luxury-modern.jpg",
+      "imageUrls": ["/hotels/hotel-luxury-modern.jpg", "/hotels/room-deluxe.jpg", "/hotels/room-suite.jpg"],
+      "rooms": [
+        {
+          "id": "blr-002-dlx",
+          "type": "Deluxe Room",
+          "maxOccupancy": 2,
+          "sizeSqft": 385,
+          "bedType": "King",
+          "imageUrl": "/hotels/room-deluxe.jpg",
+          "amenities": ["AC", "55\" LED TV", "Mini Bar", "Free WiFi", "Electronic Safe", "City View"],
+          "mealOptions": [
+            { "plan": "RoomOnly", "code": "RO", "pricePerNight": 16000 },
+            { "plan": "Breakfast", "code": "BB", "pricePerNight": 18500 },
+            { "plan": "HalfBoard", "code": "HB", "pricePerNight": 24000 },
+            { "plan": "FullBoard", "code": "FB", "pricePerNight": 29000 }
+          ]
+        },
+        {
+          "id": "blr-002-exec",
+          "type": "Executive Suite",
+          "maxOccupancy": 3,
+          "sizeSqft": 650,
+          "bedType": "King",
+          "imageUrl": "/hotels/room-suite.jpg",
+          "amenities": ["AC", "65\" LED TV", "Full Bar", "Free WiFi", "Lounge Access", "Living Room", "Bathtub", "City View"],
+          "mealOptions": [
+            { "plan": "RoomOnly", "code": "RO", "pricePerNight": 35000 },
+            { "plan": "Breakfast", "code": "BB", "pricePerNight": 38000 },
+            { "plan": "HalfBoard", "code": "HB", "pricePerNight": 44000 },
+            { "plan": "FullBoard", "code": "FB", "pricePerNight": 50000 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "blr-003",
+      "name": "ITC Gardenia",
+      "city": "Bangalore",
+      "locality": "Residency Road",
+      "address": "1 Residency Road, Bengaluru 560025",
+      "stars": 5,
+      "pricePerNight": 15000,
+      "currency": "INR",
+      "description": "India's first LEED Platinum certified hotel, combining sustainable luxury with exceptional service. ITC Gardenia is a green oasis in the heart of Bangalore's business district.",
+      "amenities": ["Infinity Pool", "Kaya Kalp Spa", "Gym", "Royal Vega (Vegetarian)", "Ottimo (Italian)", "Cubbon Pavilion", "Free WiFi", "EV Charging"],
+      "nearbyLandmarks": ["Trinity Circle Metro", "Cubbon Park", "Commercial Street", "Brigade Road", "St. Mark's Cathedral"],
+      "thumbnailUrl": "/hotels/hotel-luxury-heritage.jpg",
+      "imageUrls": ["/hotels/hotel-luxury-heritage.jpg", "/hotels/room-deluxe.jpg", "/hotels/room-suite.jpg"],
+      "rooms": [
+        {
+          "id": "blr-003-std",
+          "type": "ITC One Room",
+          "maxOccupancy": 2,
+          "sizeSqft": 350,
+          "bedType": "King",
+          "imageUrl": "/hotels/room-standard.jpg",
+          "amenities": ["AC", "50\" LED TV", "Mini Bar", "Free WiFi", "Electronic Safe", "Rain Shower"],
+          "mealOptions": [
+            { "plan": "RoomOnly", "code": "RO", "pricePerNight": 15000 },
+            { "plan": "Breakfast", "code": "BB", "pricePerNight": 17500 },
+            { "plan": "HalfBoard", "code": "HB", "pricePerNight": 22500 },
+            { "plan": "FullBoard", "code": "FB", "pricePerNight": 27500 }
+          ]
+        },
+        {
+          "id": "blr-003-dlx",
+          "type": "Luxury Room",
+          "maxOccupancy": 2,
+          "sizeSqft": 430,
+          "bedType": "King",
+          "imageUrl": "/hotels/room-deluxe.jpg",
+          "amenities": ["AC", "55\" LED TV", "Mini Bar", "Free WiFi", "Bathtub", "City View", "Nespresso Machine"],
+          "mealOptions": [
+            { "plan": "RoomOnly", "code": "RO", "pricePerNight": 19000 },
+            { "plan": "Breakfast", "code": "BB", "pricePerNight": 21500 },
+            { "plan": "HalfBoard", "code": "HB", "pricePerNight": 27000 },
+            { "plan": "FullBoard", "code": "FB", "pricePerNight": 32500 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "blr-004",
+      "name": "Novotel Bengaluru Techpark",
+      "city": "Bangalore",
+      "locality": "Whitefield",
+      "address": "EPIP Area, Whitefield, Bengaluru 560066",
+      "stars": 4,
+      "pricePerNight": 7500,
+      "currency": "INR",
+      "description": "Modern 4-star hotel in Whitefield, Bangalore's premier IT hub. Ideal for business travellers visiting RMZ EcoWorld, Bagmane Tech Park, and other tech campuses with shuttle connectivity.",
+      "amenities": ["Swimming Pool", "Gym", "The Square Restaurant", "Bar", "Free WiFi", "Business Center", "Meeting Rooms", "24-hour Reception"],
+      "nearbyLandmarks": ["RMZ EcoWorld", "Bagmane Tech Park", "Whitefield IT Corridor", "Forum Shantiniketan Mall", "Hopefarm Junction"],
+      "thumbnailUrl": "/hotels/hotel-midrange.jpg",
+      "imageUrls": ["/hotels/hotel-midrange.jpg", "/hotels/room-standard.jpg", "/hotels/room-deluxe.jpg"],
+      "rooms": [
+        {
+          "id": "blr-004-std",
+          "type": "Standard Room",
+          "maxOccupancy": 2,
+          "sizeSqft": 290,
+          "bedType": "Queen",
+          "imageUrl": "/hotels/room-standard.jpg",
+          "amenities": ["AC", "42\" LED TV", "Free WiFi", "Work Desk", "Electronic Safe"],
+          "mealOptions": [
+            { "plan": "RoomOnly", "code": "RO", "pricePerNight": 7500 },
+            { "plan": "Breakfast", "code": "BB", "pricePerNight": 9000 },
+            { "plan": "HalfBoard", "code": "HB", "pricePerNight": 12500 },
+            { "plan": "FullBoard", "code": "FB", "pricePerNight": 15800 }
+          ]
+        },
+        {
+          "id": "blr-004-sup",
+          "type": "Superior Room",
+          "maxOccupancy": 2,
+          "sizeSqft": 340,
+          "bedType": "King",
+          "imageUrl": "/hotels/room-deluxe.jpg",
+          "amenities": ["AC", "50\" LED TV", "Mini Fridge", "Free WiFi", "Work Desk", "Pool View"],
+          "mealOptions": [
+            { "plan": "RoomOnly", "code": "RO", "pricePerNight": 9500 },
+            { "plan": "Breakfast", "code": "BB", "pricePerNight": 11000 },
+            { "plan": "HalfBoard", "code": "HB", "pricePerNight": 14500 },
+            { "plan": "FullBoard", "code": "FB", "pricePerNight": 18000 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "blr-005",
+      "name": "Treebo Hitec City Bengaluru",
+      "city": "Bangalore",
+      "locality": "Koramangala",
+      "address": "80 Feet Road, 6th Block, Koramangala, Bengaluru 560095",
+      "stars": 3,
+      "pricePerNight": 3200,
+      "currency": "INR",
+      "description": "Contemporary budget hotel in vibrant Koramangala, Bangalore's startup and dining capital. Clean, comfortable rooms with all essential amenities at an unbeatable price point.",
+      "amenities": ["Restaurant", "Free WiFi", "24-hour Reception", "Parking", "Laundry Service", "Room Service"],
+      "nearbyLandmarks": ["Koramangala Forum Mall", "Jyoti Nivas College", "Sony World Signal", "HSR Layout", "Silk Board Junction"],
+      "thumbnailUrl": "/hotels/hotel-budget.jpg",
+      "imageUrls": ["/hotels/hotel-budget.jpg", "/hotels/room-standard.jpg"],
+      "rooms": [
+        {
+          "id": "blr-005-std",
+          "type": "Standard Room",
+          "maxOccupancy": 2,
+          "sizeSqft": 200,
+          "bedType": "Double",
+          "imageUrl": "/hotels/room-standard.jpg",
+          "amenities": ["AC", "32\" LED TV", "Free WiFi", "Work Desk"],
+          "mealOptions": [
+            { "plan": "RoomOnly", "code": "RO", "pricePerNight": 3200 },
+            { "plan": "Breakfast", "code": "BB", "pricePerNight": 3900 },
+            { "plan": "HalfBoard", "code": "HB", "pricePerNight": 5200 },
+            { "plan": "FullBoard", "code": "FB", "pricePerNight": 6500 }
+          ]
+        },
+        {
+          "id": "blr-005-dlx",
+          "type": "Deluxe Room",
+          "maxOccupancy": 2,
+          "sizeSqft": 260,
+          "bedType": "King",
+          "imageUrl": "/hotels/room-deluxe.jpg",
+          "amenities": ["AC", "40\" LED TV", "Free WiFi", "Mini Fridge", "Work Desk"],
+          "mealOptions": [
+            { "plan": "RoomOnly", "code": "RO", "pricePerNight": 4200 },
+            { "plan": "Breakfast", "code": "BB", "pricePerNight": 4900 },
+            { "plan": "HalfBoard", "code": "HB", "pricePerNight": 6200 },
+            { "plan": "FullBoard", "code": "FB", "pricePerNight": 7600 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mum-001",
+      "name": "Taj Mahal Palace",
+      "city": "Mumbai",
+      "locality": "Colaba",
+      "address": "Apollo Bunder, Colaba, Mumbai 400001",
+      "stars": 5,
+      "pricePerNight": 32000,
+      "currency": "INR",
+      "description": "India's most iconic heritage luxury hotel overlooking the Gateway of India. Built in 1903, the Taj Mahal Palace blends Moorish, Oriental and Florentine styles with unmatched service and history.",
+      "amenities": ["Swimming Pool", "Jiva Spa", "Fitness Center", "Wasabi (Japanese)", "Masala Kraft (Indian)", "Sea Lounge", "Harbour Bar", "Free WiFi", "Butler Service", "Valet Parking"],
+      "nearbyLandmarks": ["Gateway of India", "Colaba Causeway", "Leopold Cafe", "Elephanta Caves Ferry", "BEST Bus Terminus"],
+      "thumbnailUrl": "/hotels/hotel-taj-mumbai.jpg",
+      "imageUrls": ["/hotels/hotel-taj-mumbai.jpg", "/hotels/hotel-luxury-sea.jpg", "/hotels/room-suite.jpg"],
+      "rooms": [
+        {
+          "id": "mum-001-dlx",
+          "type": "Deluxe Room",
+          "maxOccupancy": 2,
+          "sizeSqft": 400,
+          "bedType": "King",
+          "imageUrl": "/hotels/room-deluxe.jpg",
+          "amenities": ["AC", "55\" LED TV", "Mini Bar", "Free WiFi", "Heritage Decor", "Electronic Safe"],
+          "mealOptions": [
+            { "plan": "RoomOnly", "code": "RO", "pricePerNight": 32000 },
+            { "plan": "Breakfast", "code": "BB", "pricePerNight": 36000 },
+            { "plan": "HalfBoard", "code": "HB", "pricePerNight": 44000 },
+            { "plan": "FullBoard", "code": "FB", "pricePerNight": 52000 }
+          ]
+        },
+        {
+          "id": "mum-001-sea",
+          "type": "Sea View Room",
+          "maxOccupancy": 2,
+          "sizeSqft": 450,
+          "bedType": "King",
+          "imageUrl": "/hotels/hotel-luxury-sea.jpg",
+          "amenities": ["AC", "55\" LED TV", "Mini Bar", "Free WiFi", "Sea View", "Bathtub", "Bathrobe"],
+          "mealOptions": [
+            { "plan": "RoomOnly", "code": "RO", "pricePerNight": 42000 },
+            { "plan": "Breakfast", "code": "BB", "pricePerNight": 46000 },
+            { "plan": "HalfBoard", "code": "HB", "pricePerNight": 54000 },
+            { "plan": "FullBoard", "code": "FB", "pricePerNight": 62000 }
+          ]
+        },
+        {
+          "id": "mum-001-suite",
+          "type": "Grand Luxury Suite",
+          "maxOccupancy": 4,
+          "sizeSqft": 1200,
+          "bedType": "King",
+          "imageUrl": "/hotels/room-suite.jpg",
+          "amenities": ["AC", "65\" LED TV", "Full Bar", "Free WiFi", "Sea View", "Private Terrace", "Living Room", "Butler Service", "Jacuzzi"],
+          "mealOptions": [
+            { "plan": "RoomOnly", "code": "RO", "pricePerNight": 120000 },
+            { "plan": "Breakfast", "code": "BB", "pricePerNight": 126000 },
+            { "plan": "HalfBoard", "code": "HB", "pricePerNight": 140000 },
+            { "plan": "FullBoard", "code": "FB", "pricePerNight": 155000 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mum-002",
+      "name": "The Oberoi Mumbai",
+      "city": "Mumbai",
+      "locality": "Nariman Point",
+      "address": "Nariman Point, Mumbai 400021",
+      "stars": 5,
+      "pricePerNight": 28000,
+      "currency": "INR",
+      "description": "Ultramodern luxury hotel offering panoramic views of the Arabian Sea and Marine Drive. The Oberoi Mumbai redefines contemporary luxury with sleek design and personalised service.",
+      "amenities": ["Infinity Pool", "Oberoi Spa", "Gym", "Fenix Restaurant", "360° Bar", "Free WiFi", "Valet Parking", "Chauffeur Service", "Private Cinema"],
+      "nearbyLandmarks": ["Marine Drive", "Nariman Point Financial District", "NCPA", "Churchgate Station", "Mantralaya"],
+      "thumbnailUrl": "/hotels/hotel-luxury-sea.jpg",
+      "imageUrls": ["/hotels/hotel-luxury-sea.jpg", "/hotels/hotel-luxury-modern.jpg", "/hotels/room-suite.jpg"],
+      "rooms": [
+        {
+          "id": "mum-002-dlx",
+          "type": "Deluxe Room",
+          "maxOccupancy": 2,
+          "sizeSqft": 430,
+          "bedType": "King",
+          "imageUrl": "/hotels/room-deluxe.jpg",
+          "amenities": ["AC", "55\" LED TV", "Mini Bar", "Free WiFi", "Sea View", "Rain Shower", "Bathrobe"],
+          "mealOptions": [
+            { "plan": "RoomOnly", "code": "RO", "pricePerNight": 28000 },
+            { "plan": "Breakfast", "code": "BB", "pricePerNight": 31500 },
+            { "plan": "HalfBoard", "code": "HB", "pricePerNight": 39000 },
+            { "plan": "FullBoard", "code": "FB", "pricePerNight": 46000 }
+          ]
+        },
+        {
+          "id": "mum-002-prem",
+          "type": "Premier Room",
+          "maxOccupancy": 2,
+          "sizeSqft": 520,
+          "bedType": "King",
+          "imageUrl": "/hotels/room-suite.jpg",
+          "amenities": ["AC", "65\" LED TV", "Full Bar", "Free WiFi", "Panoramic Sea View", "Bathtub", "Butler Service"],
+          "mealOptions": [
+            { "plan": "RoomOnly", "code": "RO", "pricePerNight": 38000 },
+            { "plan": "Breakfast", "code": "BB", "pricePerNight": 42000 },
+            { "plan": "HalfBoard", "code": "HB", "pricePerNight": 50000 },
+            { "plan": "FullBoard", "code": "FB", "pricePerNight": 58000 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mum-003",
+      "name": "Trident Nariman Point",
+      "city": "Mumbai",
+      "locality": "Nariman Point",
+      "address": "Nariman Point, Mumbai 400021",
+      "stars": 5,
+      "pricePerNight": 16500,
+      "currency": "INR",
+      "description": "Part of the Oberoi Group, Trident Nariman Point offers contemporary luxury with stunning Marine Drive and Arabian Sea views. Excellent value luxury in Mumbai's financial heart.",
+      "amenities": ["Swimming Pool", "Fitness Center", "Trattoria (Italian)", "Sushi & More", "Veranda Cafe", "Free WiFi", "Business Center", "Valet Parking"],
+      "nearbyLandmarks": ["Marine Drive", "NCPA", "Backbay Reclamation", "Nariman Point BRT", "Churchgate Station"],
+      "thumbnailUrl": "/hotels/hotel-luxury-sea.jpg",
+      "imageUrls": ["/hotels/hotel-luxury-sea.jpg", "/hotels/room-standard.jpg", "/hotels/room-deluxe.jpg"],
+      "rooms": [
+        {
+          "id": "mum-003-std",
+          "type": "Standard Room",
+          "maxOccupancy": 2,
+          "sizeSqft": 320,
+          "bedType": "King",
+          "imageUrl": "/hotels/room-standard.jpg",
+          "amenities": ["AC", "46\" LED TV", "Mini Fridge", "Free WiFi", "Work Desk"],
+          "mealOptions": [
+            { "plan": "RoomOnly", "code": "RO", "pricePerNight": 16500 },
+            { "plan": "Breakfast", "code": "BB", "pricePerNight": 19000 },
+            { "plan": "HalfBoard", "code": "HB", "pricePerNight": 24500 },
+            { "plan": "FullBoard", "code": "FB", "pricePerNight": 29500 }
+          ]
+        },
+        {
+          "id": "mum-003-sea",
+          "type": "Sea View Room",
+          "maxOccupancy": 2,
+          "sizeSqft": 360,
+          "bedType": "King",
+          "imageUrl": "/hotels/hotel-luxury-sea.jpg",
+          "amenities": ["AC", "50\" LED TV", "Mini Bar", "Free WiFi", "Sea View", "Electronic Safe"],
+          "mealOptions": [
+            { "plan": "RoomOnly", "code": "RO", "pricePerNight": 20000 },
+            { "plan": "Breakfast", "code": "BB", "pricePerNight": 22500 },
+            { "plan": "HalfBoard", "code": "HB", "pricePerNight": 28000 },
+            { "plan": "FullBoard", "code": "FB", "pricePerNight": 33500 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mum-004",
+      "name": "Novotel Mumbai Juhu Beach",
+      "city": "Mumbai",
+      "locality": "Juhu",
+      "address": "Balraj Sahani Marg, Juhu, Mumbai 400049",
+      "stars": 4,
+      "pricePerNight": 9500,
+      "currency": "INR",
+      "description": "Beachfront hotel steps away from the famous Juhu Beach, close to Bollywood studios and the domestic airport. Perfect blend of leisure and business with direct beach access.",
+      "amenities": ["Beachfront Pool", "Gym", "Gadda Da Vida Restaurant", "Nook Bar", "Free WiFi", "24-hour Reception", "Airport Shuttle", "Beach Access"],
+      "nearbyLandmarks": ["Juhu Beach", "ISKCON Temple", "Mumbai Domestic Airport", "Juhu JVPD Market", "Prithvi Theatre"],
+      "thumbnailUrl": "/hotels/hotel-beach.jpg",
+      "imageUrls": ["/hotels/hotel-beach.jpg", "/hotels/room-standard.jpg", "/hotels/room-deluxe.jpg"],
+      "rooms": [
+        {
+          "id": "mum-004-std",
+          "type": "Superior Room",
+          "maxOccupancy": 2,
+          "sizeSqft": 290,
+          "bedType": "Queen",
+          "imageUrl": "/hotels/room-standard.jpg",
+          "amenities": ["AC", "42\" LED TV", "Mini Fridge", "Free WiFi", "Work Desk"],
+          "mealOptions": [
+            { "plan": "RoomOnly", "code": "RO", "pricePerNight": 9500 },
+            { "plan": "Breakfast", "code": "BB", "pricePerNight": 11500 },
+            { "plan": "HalfBoard", "code": "HB", "pricePerNight": 15500 },
+            { "plan": "FullBoard", "code": "FB", "pricePerNight": 19200 }
+          ]
+        },
+        {
+          "id": "mum-004-beach",
+          "type": "Beach View Room",
+          "maxOccupancy": 2,
+          "sizeSqft": 350,
+          "bedType": "King",
+          "imageUrl": "/hotels/hotel-beach.jpg",
+          "amenities": ["AC", "50\" LED TV", "Mini Bar", "Free WiFi", "Beach View", "Balcony"],
+          "mealOptions": [
+            { "plan": "RoomOnly", "code": "RO", "pricePerNight": 13500 },
+            { "plan": "Breakfast", "code": "BB", "pricePerNight": 15500 },
+            { "plan": "HalfBoard", "code": "HB", "pricePerNight": 19500 },
+            { "plan": "FullBoard", "code": "FB", "pricePerNight": 23500 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mum-005",
+      "name": "ibis Mumbai Airport",
+      "city": "Mumbai",
+      "locality": "BKC / Kurla",
+      "address": "Near Mumbai International Airport, Kurla West, Mumbai 400070",
+      "stars": 3,
+      "pricePerNight": 4200,
+      "currency": "INR",
+      "description": "Smart and affordable hotel minutes from Chhatrapati Shivaji Maharaj International Airport and the BKC business district. Ideal for transit guests and business travellers seeking value.",
+      "amenities": ["Restaurant", "Bar", "Free WiFi", "Gym", "24-hour Reception", "Airport Shuttle", "Parking"],
+      "nearbyLandmarks": ["CSIA International Airport", "BKC Business District", "Kurla Station", "Phoenix Marketcity Mall", "MMRDA Ground"],
+      "thumbnailUrl": "/hotels/hotel-budget.jpg",
+      "imageUrls": ["/hotels/hotel-budget.jpg", "/hotels/room-standard.jpg"],
+      "rooms": [
+        {
+          "id": "mum-005-std",
+          "type": "Standard Room",
+          "maxOccupancy": 2,
+          "sizeSqft": 215,
+          "bedType": "Queen",
+          "imageUrl": "/hotels/room-standard.jpg",
+          "amenities": ["AC", "32\" LED TV", "Free WiFi", "Work Desk"],
+          "mealOptions": [
+            { "plan": "RoomOnly", "code": "RO", "pricePerNight": 4200 },
+            { "plan": "Breakfast", "code": "BB", "pricePerNight": 5000 },
+            { "plan": "HalfBoard", "code": "HB", "pricePerNight": 6800 },
+            { "plan": "FullBoard", "code": "FB", "pricePerNight": 8500 }
+          ]
+        },
+        {
+          "id": "mum-005-sup",
+          "type": "Superior Room",
+          "maxOccupancy": 2,
+          "sizeSqft": 265,
+          "bedType": "King",
+          "imageUrl": "/hotels/room-deluxe.jpg",
+          "amenities": ["AC", "40\" LED TV", "Free WiFi", "Mini Fridge", "Work Desk"],
+          "mealOptions": [
+            { "plan": "RoomOnly", "code": "RO", "pricePerNight": 5500 },
+            { "plan": "Breakfast", "code": "BB", "pricePerNight": 6300 },
+            { "plan": "HalfBoard", "code": "HB", "pricePerNight": 8100 },
+            { "plan": "FullBoard", "code": "FB", "pricePerNight": 9800 }
+          ]
+        }
+      ]
+    }
+  ]
+}
